@@ -3,12 +3,14 @@
 基于酷我车机版 7.3.9.23 的可重复构建补丁工程，当前版本 **1.0.01**。包含维护的 Java 代码、Smali/资源补丁、构建发布脚本和同机音乐接口 SDK；原厂代码由构建时提供的原始 APK 解包得到。
 
 - [下载安装包](https://github.com/cxcboss/kuwo-music-car/releases/latest)
+- [版本记录与验证结果](docs/版本更新.md)
 - [AI 接手必读](docs/AI接手必读.md)
 - [修改内容与启动机制](docs/修改说明.md)
 - [GitHub 更新机制](docs/更新机制.md)
 - [构建与发布](docs/构建与发布.md)
 - [完整接口说明](sdk/接入说明.md)
 - [其它 App / AI 对接指南：推荐、歌单分类、逐字歌词](sdk/其它App对接指南.md)
+- [CabinDeck 对接要点](sdk/CabinDeck对接要点.md)
 
 ## 目录
 
