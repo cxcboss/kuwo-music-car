@@ -9,6 +9,7 @@
 - [GitHub 更新机制](docs/更新机制.md)
 - [构建与发布](docs/构建与发布.md)
 - [完整接口说明](sdk/接入说明.md)
+- [同机接入与验收清单](docs/同机接入与验收.md)
 - [其它 App / AI 对接指南：推荐、歌单分类、逐字歌词](sdk/其它App对接指南.md)
 - [CabinDeck 对接要点](sdk/CabinDeck对接要点.md)
 
